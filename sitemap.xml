@@ -135,4 +135,14 @@
     <image:image><image:loc>https://caferoa.com/img/robusta-dak-nong-vuon.webp</image:loc><image:title>Vườn cà phê Robusta Đắk Nông vào chính vụ</image:title></image:image>
     <image:image><image:loc>https://caferoa.com/img/robusta-dak-nong-chin.webp</image:loc><image:title>Chùm quả cà phê Robusta chín đỏ ở Đắk Nông</image:title></image:image>
   </url>
+  <url>
+    <loc>https://caferoa.com/ca-phe-sach-nguon-goc-ro-rang.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://caferoa.com/img/cafe-sach-vung-trong.webp</image:loc><image:title>Đồi cà phê trên cao nguyên Lâm Đồng</image:title></image:image>
+    <image:image><image:loc>https://caferoa.com/img/cafe-sach-phoi-gian.webp</image:loc><image:title>Phơi cà phê chín trên giàn lưới cao</image:title></image:image>
+    <image:image><image:loc>https://caferoa.com/img/cafe-sach-3-phuong-phap.webp</image:loc><image:title>Ba phương pháp sơ chế cà phê washed, honey, natural</image:title></image:image>
+    <image:image><image:loc>https://caferoa.com/img/cafe-sach-phoi-nui.webp</image:loc><image:title>Giàn phơi cà phê trên vùng núi cao</image:title></image:image>
+  </url>
 </urlset>
